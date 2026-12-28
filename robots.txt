@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paneltannerobelisk.github.io/overstrike-mod-manager-mod-installation-insta/sitemap.xml
